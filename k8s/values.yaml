@@ -1,0 +1,16 @@
+replicaCount: 2
+
+image:
+  repository: python-api
+  tag: latest
+
+service:
+  type: ClusterIP
+  port: 80
+
+redis:
+  password: redis-123
+
+ingress:
+  enabled: true
+  host: localhost
